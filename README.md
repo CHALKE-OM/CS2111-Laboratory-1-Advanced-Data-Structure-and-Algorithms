@@ -63,7 +63,7 @@ Each experiment folder contains the Python source code, a README with implementa
 2. Run the Python program (Python 3.8 or later):
 
    ```bash
-   python EXPXX.py
+   python EXPXX_Experimnent_Name.py
    ```
 
    Use `python3` instead of `python` on Linux or macOS. Follow the experiment-specific README for the expected input format and sample output.
