@@ -1,20 +1,11 @@
-
-# Experiment 9: 0/1 Knapsack using Dynamic Programming
-
-
-# Step 1: Utility Function to Find Maximum
 def find_max(a, b):
     return max(a, b)
 
-
-# Step 2: Knapsack Function using Dynamic Programming
 def knapsack(W, wt, val, n):
 
-    # Create DP table
     dp = [[0 for _ in range(W + 1)]
           for _ in range(n + 1)]
 
-    # Fill the DP table
     for i in range(n + 1):
         for w in range(W + 1):
 
@@ -33,7 +24,6 @@ def knapsack(W, wt, val, n):
     return dp[n][W]
 
 
-# Step 3: Main Function
 def main():
 
     n = int(input("Enter number of items: "))
